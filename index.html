@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexio — Privacy Policy / Політика конфіденційності</title>
+    <style>
+        :root {
+            --bg: #ffffff;
+            --text: #1d1d1f;
+            --secondary: #6e6e73;
+            --accent: #0071e3;
+            --border: #e5e5e7;
+            --card-bg: #f5f5f7;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg: #1d1d1f;
+                --text: #f5f5f7;
+                --secondary: #a1a1a6;
+                --accent: #2997ff;
+                --border: #38383a;
+                --card-bg: #2c2c2e;
+            }
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+            padding: 0;
+        }
+
+        .container {
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 40px 24px 80px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 48px;
+        }
+
+        header h1 {
+            font-size: 2rem;
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+
+        header p {
+            color: var(--secondary);
+            font-size: 0.95rem;
+        }
+
+        .lang-toggle {
+            display: flex;
+            justify-content: center;
+            gap: 8px;
+            margin-bottom: 40px;
+        }
+
+        .lang-toggle button {
+            padding: 8px 20px;
+            border: 1px solid var(--border);
+            border-radius: 20px;
+            background: var(--card-bg);
+            color: var(--text);
+            font-size: 0.9rem;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .lang-toggle button.active {
+            background: var(--accent);
+            color: #ffffff;
+            border-color: var(--accent);
+        }
+
+        .lang-toggle button:hover:not(.active) {
+            border-color: var(--accent);
+        }
+
+        section {
+            margin-bottom: 32px;
+        }
+
+        section h2 {
+            font-size: 1.3rem;
+            font-weight: 600;
+            margin-bottom: 12px;
+            padding-bottom: 8px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        section p, section li {
+            color: var(--text);
+            font-size: 0.95rem;
+            margin-bottom: 8px;
+        }
+
+        section ul {
+            padding-left: 24px;
+            margin-bottom: 12px;
+        }
+
+        section li {
+            margin-bottom: 4px;
+        }
+
+        a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .content-block {
+            display: none;
+        }
+
+        .content-block.active {
+            display: block;
+        }
+
+        footer {
+            text-align: center;
+            padding-top: 32px;
+            border-top: 1px solid var(--border);
+            color: var(--secondary);
+            font-size: 0.85rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Flexio</h1>
+            <p id="header-subtitle">Політика конфіденційності</p>
+        </header>
+
+        <div class="lang-toggle">
+            <button id="btn-ua" class="active" onclick="switchLang('ua')">Українська</button>
+            <button id="btn-en" onclick="switchLang('en')">English</button>
+        </div>
+
+        <!-- Ukrainian Content -->
+        <div id="content-ua" class="content-block active">
+            <section>
+                <h2>1. Вступ</h2>
+                <p>Ця Політика конфіденційності описує, як Flexio ("додаток", "ми") збирає, використовує та захищає ваші дані. Flexio — це iOS-додаток для відстеження тренувань, який поважає вашу конфіденційність та зберігає ваші дані під вашим контролем.</p>
+            </section>
+
+            <section>
+                <h2>2. Які дані ми збираємо</h2>
+                <p>Flexio збирає та зберігає наступні категорії даних, які ви створюєте під час використання додатку:</p>
+                <ul>
+                    <li><strong>Дані тренувань</strong> — журнали тренувань, включаючи дату, тривалість, нотатки та порядок вправ</li>
+                    <li><strong>Історія вправ</strong> — записи вправ з підходами, повтореннями та вагою</li>
+                    <li><strong>Вимірювання тіла</strong> — записи вимірювань тіла (вага, обхвати тощо)</li>
+                    <li><strong>Записи каталогу вправ</strong> — створені вами вправи з назвами, групами м'язів та описами</li>
+                </ul>
+                <p>Усі ці дані створюються виключно вами в процесі використання додатку.</p>
+            </section>
+
+            <section>
+                <h2>3. Як ми зберігаємо дані</h2>
+                <p>Ваші дані зберігаються локально на вашому пристрої за допомогою технології SwiftData від Apple. Дані знаходяться безпосередньо на вашому iPhone і не передаються на зовнішні сервери.</p>
+            </section>
+
+            <section>
+                <h2>4. Синхронізація iCloud</h2>
+                <p>Якщо на вашому пристрої увімкнено iCloud, Flexio автоматично синхронізує ваші дані через Apple CloudKit. Це дозволяє вам отримувати доступ до ваших тренувань на всіх ваших пристроях Apple.</p>
+                <p>Синхронізація iCloud:</p>
+                <ul>
+                    <li>Використовує інфраструктуру Apple CloudKit</li>
+                    <li>Шифрує дані під час передачі та зберігання</li>
+                    <li>Керується вашими налаштуваннями iCloud</li>
+                    <li>Може бути вимкнена в налаштуваннях iCloud на вашому пристрої</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>5. Передача даних третім сторонам</h2>
+                <p>Flexio <strong>не передає</strong> ваші дані жодним третім сторонам. Ваші дані залишаються виключно на вашому пристрої та у вашому обліковому записі iCloud (якщо синхронізацію увімкнено).</p>
+            </section>
+
+            <section>
+                <h2>6. Аналітика та відстеження</h2>
+                <p>Flexio <strong>не збирає</strong> аналітику, не використовує рекламні ідентифікатори та не здійснює жодного відстеження користувачів. Ми не використовуємо сторонні SDK для аналітики, реклами чи відстеження.</p>
+            </section>
+
+            <section>
+                <h2>7. Зберігання та видалення даних</h2>
+                <p>Ваші дані зберігаються безстроково до моменту, поки ви самостійно не вирішите їх видалити. Ви можете видалити свої дані наступними способами:</p>
+                <ul>
+                    <li><strong>Видалення додатку</strong> — видалення Flexio з вашого пристрою видаляє всі локальні дані</li>
+                    <li><strong>Вимкнення iCloud синхронізації</strong> — вимкнення синхронізації iCloud для Flexio видаляє дані з хмарного сховища</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>8. Вікові обмеження</h2>
+                <p>Flexio не призначений для дітей віком до 13 років. Ми свідомо не збираємо персональні дані від дітей молодше 13 років. Якщо ви вважаєте, що дитина молодше 13 років надала нам свої дані, будь ласка, зв'яжіться з нами за адресою нижче.</p>
+            </section>
+
+            <section>
+                <h2>9. Контактна інформація</h2>
+                <p>Якщо у вас є запитання щодо цієї Політики конфіденційності або обробки ваших даних, зв'яжіться з нами:</p>
+                <p><strong>Email:</strong> <a href="mailto:privacy@flexio-app.com">privacy@flexio-app.com</a></p>
+            </section>
+
+            <section>
+                <h2>10. Зміни до цієї політики</h2>
+                <p>Ми можемо оновлювати цю Політику конфіденційності час від часу. Про будь-які зміни ми повідомимо, оновивши дату "Останнє оновлення" на цій сторінці.</p>
+            </section>
+
+            <footer>
+                <p><strong>Дата набрання чинності:</strong> 15 червня 2025</p>
+                <p><strong>Останнє оновлення:</strong> 15 червня 2025</p>
+            </footer>
+        </div>
+
+        <!-- English Content -->
+        <div id="content-en" class="content-block">
+            <section>
+                <h2>1. Introduction</h2>
+                <p>This Privacy Policy describes how Flexio ("the app", "we") collects, uses, and protects your data. Flexio is an iOS workout tracking app that respects your privacy and keeps your data under your control.</p>
+            </section>
+
+            <section>
+                <h2>2. Data We Collect</h2>
+                <p>Flexio collects and stores the following categories of data that you create while using the app:</p>
+                <ul>
+                    <li><strong>Workout data</strong> — workout logs including date, duration, notes, and exercise order</li>
+                    <li><strong>Exercise history</strong> — exercise entries with sets, reps, and weight</li>
+                    <li><strong>Body measurements</strong> — body measurement records (weight, circumferences, etc.)</li>
+                    <li><strong>Exercise catalog entries</strong> — exercises you create with names, muscle groups, and descriptions</li>
+                </ul>
+                <p>All of this data is created exclusively by you during your use of the app.</p>
+            </section>
+
+            <section>
+                <h2>3. How We Store Data</h2>
+                <p>Your data is stored locally on your device using Apple's SwiftData technology. The data resides directly on your iPhone and is not transmitted to external servers.</p>
+            </section>
+
+            <section>
+                <h2>4. iCloud Sync</h2>
+                <p>If iCloud is enabled on your device, Flexio automatically syncs your data via Apple CloudKit. This allows you to access your workouts across all your Apple devices.</p>
+                <p>iCloud sync:</p>
+                <ul>
+                    <li>Uses Apple's CloudKit infrastructure</li>
+                    <li>Encrypts data in transit and at rest</li>
+                    <li>Is governed by your iCloud settings</li>
+                    <li>Can be disabled in iCloud settings on your device</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>5. Third-Party Data Sharing</h2>
+                <p>Flexio does <strong>not share</strong> your data with any third parties. Your data remains exclusively on your device and in your iCloud account (if sync is enabled).</p>
+            </section>
+
+            <section>
+                <h2>6. Analytics and Tracking</h2>
+                <p>Flexio does <strong>not collect</strong> analytics, does not use advertising identifiers, and does not perform any user tracking. We do not use third-party SDKs for analytics, advertising, or tracking.</p>
+            </section>
+
+            <section>
+                <h2>7. Data Retention and Deletion</h2>
+                <p>Your data is stored indefinitely until you decide to delete it. You can delete your data in the following ways:</p>
+                <ul>
+                    <li><strong>Deleting the app</strong> — removing Flexio from your device deletes all local data</li>
+                    <li><strong>Disabling iCloud sync</strong> — turning off iCloud sync for Flexio removes data from cloud storage</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>8. Age Restrictions</h2>
+                <p>Flexio is not intended for children under the age of 13. We do not knowingly collect personal data from children under 13. If you believe a child under 13 has provided us with their data, please contact us at the address below.</p>
+            </section>
+
+            <section>
+                <h2>9. Contact Information</h2>
+                <p>If you have questions about this Privacy Policy or how your data is handled, please contact us:</p>
+                <p><strong>Email:</strong> <a href="mailto:privacy@flexio-app.com">privacy@flexio-app.com</a></p>
+            </section>
+
+            <section>
+                <h2>10. Changes to This Policy</h2>
+                <p>We may update this Privacy Policy from time to time. We will notify you of any changes by updating the "Last Updated" date on this page.</p>
+            </section>
+
+            <footer>
+                <p><strong>Effective date:</strong> June 15, 2025</p>
+                <p><strong>Last updated:</strong> June 15, 2025</p>
+            </footer>
+        </div>
+    </div>
+
+    <script>
+        function switchLang(lang) {
+            const uaContent = document.getElementById('content-ua');
+            const enContent = document.getElementById('content-en');
+            const btnUa = document.getElementById('btn-ua');
+            const btnEn = document.getElementById('btn-en');
+            const subtitle = document.getElementById('header-subtitle');
+
+            if (lang === 'ua') {
+                uaContent.classList.add('active');
+                enContent.classList.remove('active');
+                btnUa.classList.add('active');
+                btnEn.classList.remove('active');
+                subtitle.textContent = 'Політика конфіденційності';
+                document.documentElement.lang = 'uk';
+            } else {
+                enContent.classList.add('active');
+                uaContent.classList.remove('active');
+                btnEn.classList.add('active');
+                btnUa.classList.remove('active');
+                subtitle.textContent = 'Privacy Policy';
+                document.documentElement.lang = 'en';
+            }
+        }
+    </script>
+</body>
+</html>
